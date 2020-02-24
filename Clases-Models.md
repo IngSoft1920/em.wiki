@@ -1,6 +1,7 @@
 ### public class BajaModel
 `Constructor 1: public BajaModel(int id_Empleado,int id_Baja, String duracion,boolean estado)`
 `Constructor 2: public BajaModel(BajaBean baja)`
+### 
 `public boolean isEstado()`
 > Ademas de las clases get y set de los atributos
 ### public class EmpleadoModel
