@@ -19,9 +19,15 @@
 ### 
 `public static void eliminarEmpleado(String correo)`
 > Elimina un empleado de una base de datos a partir de su correo.
+### 
+`public static DatoEmpleadoBean sacaEmpleado(int id_empleado)`
+> Envía los datos del empleado correspondiente al id, envía su nombre (String), telefono (String), correo (String) y nombre_rol (Nombre_rol)
 ### public class NominaDAO
 `public static void asignarNomina(int id_Empleado,int sueldo)`
 > Inserta en la base de datos las nominas, con su id_empleado (int) y sueldo (int)
+### 
+`public static List<NominaModel> verNomina(int id_Empleado)`
+> Envía la nómina que corresponde con su id_Empleado, envia su id_nomina(int), id_empleado(int), id_incentivo(int), id_sueldo(int), valor(int)
 ### public class TurnoDAO
 `public static void añadirTurno(int id_Empleado, String horarioInicio, String horarioFin)`
 > Inserta los turnos de los empleados en la base de datos, con su id_empleado (int), horarioInicio (String) y horarioFin (String)
@@ -31,3 +37,6 @@
 ### public class VacacionesDAO
 `public static List<VacacionesModel> sacaVacaciones(int id_empleado)`
 > Envia las vacaciones correspondientes a un empleado, envia su id_empleado (int), id_vacaciones (int), duracion (String) y estado (boolean)
+### 
+`public static void editaVacacion(VacacionBean vacacion)`
+> Cambia el estado(boolean) del VacacionBean que le llega
