@@ -6,6 +6,7 @@
 > Ademas de las clases get y set de los atributos
 ### public class EmpleadoModel
 `Constructor 1: public EmpleadoModel(int id_Empleado, int id_Turno)`
+### 
 `Constructor 2: public EmpleadoModel(int id_Empleado, String id_Rol, boolean estado)`
 ### public class EmpleadoModelC2
 `public EmpleadoModelC2(int id_Empleado, String nombre, boolean estado)`
