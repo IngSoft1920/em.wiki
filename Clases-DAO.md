@@ -1,6 +1,12 @@
 ### public class BajaDAO
 `public static List<BajaModel> BajaModelSacaBajas(int id_empleado)`
 > Envía la baja con el id_empleado(es un int) que la pide junto con su id_baja (int), duracion (String) y estado (boolean)
+### 
+`public static void editaBaja(BajaBean baja)`
+> Cambia el estado (boolean) de la baja que le llega (BajaBean)
+### 
+`public static void insertaBaja(int id_empleado,String duracion)`
+> Inserta una nueva baja con su id_empleado y duración
 ### public class EmpleadoDAO
 `public static EmpleadoModel sacaEmpleados()`
 > Envía todos los empleados, es decir su id_empleado (int) junto con su id_turno (int)
