@@ -74,7 +74,7 @@
   - Salida
     >`{}`
 
-### `/eliminarEmpleado POST`
+### `/eliminarEmpleado POST` CM
   - Entrada
     >`{'correo_empleado':String}`
     >Recibimos el correo (email) del empleado que vamos a 
