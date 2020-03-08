@@ -53,18 +53,18 @@
 ### `/creaEmpleado POST` CM
   - Entrada
     >{
-       >`'id_empleado':int`
+       >`'id':int`
 
        >`'nombre':String`
 
        >`'telefono':String`
 
-       >`'correo':String`
+       >`'email':String`
 
-       >`'rol':String`
+       >`'ocupacion':String`
         
        >`'id_hotel':int`
-
+        >`'valor':int`
        >`'fecha_contratacion':Date yyyy/mm/dd`
      >}
 
@@ -76,9 +76,7 @@
 
 ### `/eliminarEmpleado POST` CM
   - Entrada
-    >`{'correo_empleado':String}`
-    >Recibimos el correo (email) del empleado que vamos a 
-     eliminar
+    >`{'id':int}`
      
   - Salida
     >`{}`
