@@ -65,6 +65,7 @@
         
        >`'id_hotel':int`
 
+       >`'fecha_contratacion':Date yyyy/mm/dd`
      >}
 
      >Recibimos id_empleado,nombre,telefono, correo y 
