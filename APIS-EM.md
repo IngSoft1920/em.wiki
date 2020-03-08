@@ -62,9 +62,9 @@
        >`'email':String`
 
        >`'ocupacion':String`
-        
+     
        >`'id_hotel':int`
-        >`'valor':int`
+       >`'valor':int`
        >`'fecha_contratacion':Date yyyy/mm/dd`
      >}
 
