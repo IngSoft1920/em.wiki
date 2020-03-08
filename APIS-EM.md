@@ -15,11 +15,10 @@
 
      >}
 
-### `/creaTurno POST`
+### `/creaTurno POST` DHO
   - Entrada:
     >{
 
-       >`'id_turno':int`
 
        >`'id_empleado':String`
 
@@ -34,7 +33,7 @@
   - Salida
     >`{}`
 
-### `/seleccionaTurno GET`
+### `/seleccionaTurno GET` DHO
   - Entrada
     >`{}`
   - Salida
@@ -49,7 +48,21 @@
        >`'horarioFin':String`
 
      >}
+### `/sacaEmpleadoHotel GET` DHO
+  - Entrada
+    >`{
+         >`'id_hotel':int
+      }`
+  - Salida
+    >{
 
+       >`'id_empleado':int`
+
+       >`'id_hotel':String`
+
+       >`'rol':String`
+
+     >}
 ### `/creaEmpleado POST` CM
   - Entrada
     >{
