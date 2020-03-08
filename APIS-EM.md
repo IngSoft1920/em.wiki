@@ -81,20 +81,6 @@
   - Salida
     >`{}`
 
-### `/asignaNomina POST`
-  - Entrada
-    >{
-    
-     >`'id_empleado':int`
-
-     >`'valor':int`
-      
-    >}
-
-    >Recibimos el valor de la nomina
-
-  - Salida
-    >`{}`
 
 ### `/baja GET`
   - Entrada
