@@ -62,6 +62,8 @@
        >`'correo':String`
 
        >`'rol':String`
+        
+       >`'id_hotel':int`
 
      >}
 
