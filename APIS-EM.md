@@ -86,6 +86,9 @@
     >`{'id_ausencia':int}`
 
     >`{'resultado':String}` ///O bien aprobada o denegada
+
+    >`{'motivo':String}`   /// o bien baja o vacaciones
+
      
   - Salida
     >`{}`
