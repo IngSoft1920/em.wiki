@@ -81,7 +81,14 @@
   - Salida
     >`{}`
 
+### `/resultadoAusencia POST` CM
+  - Entrada
+    >`{'id_ausencia':int}`
 
+    >`{'resultado':String}` ///O bien aprobada o denegada
+     
+  - Salida
+    >`{}`
 ### `/baja GET`
   - Entrada
     >`{'id_empleado':int`} 
