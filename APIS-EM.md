@@ -50,7 +50,7 @@
 
      >}
 
-### `/creaEmpleado POST`
+### `/creaEmpleado POST` CM
   - Entrada
     >{
        >`'id_empleado':int`
