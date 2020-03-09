@@ -14,6 +14,9 @@
 `public static List<EmpleadoModelC2> sacaEmpleados2(int id_rol)`
 > Envía los empleados correspondientes a un rol, envía su id_empleado (int), nombre (String) y estado (boolean)
 ### 
+`public static List<EmpleadoModelC3> sacaEmpleados3(int id_hotel)`
+> Envía los empleados correspondientes a un hotel, envía su id_empleado (int), id_hotel(int) y nombre_rol (String)
+### 
 `public static void añadirEmpleado(int id_empleado, String nombre, String telefono, String correo)`
 > Inserta en la base de datos los empleados con su id_empleado (int),nombre (String),teléfono (String) y correo (String)
 ### 
