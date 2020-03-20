@@ -79,6 +79,8 @@
        >`'id_hotel':int`
        >`'valor':int`
        >`'fecha_contratacion':Date yyyy/mm/dd`
+       >`'contrasenia':String`
+       >`'dias_libres':int[]`
      >}
 
      >Recibimos id_empleado,nombre,telefono, correo y 
