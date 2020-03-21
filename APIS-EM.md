@@ -80,7 +80,7 @@
        >`'valor':int`
        >`'fecha_contratacion':Date yyyy/mm/dd`
        >`'contrasenia':String`
-       >`'dias_libres':int[]`
+       >`'dias_libres':int[]` (0-6 "lunes-domingo")
      >}
 
      >Recibimos id_empleado,nombre,telefono, correo y 
