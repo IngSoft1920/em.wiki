@@ -6,7 +6,7 @@
     >`{'valor':float}`
      
 
-    >Enviamos información de las vacaciones de un empleado
+    
 `/empleadoTipo GET`
   - Entrada:
     >`{'id_rol':int}`
