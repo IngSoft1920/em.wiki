@@ -88,6 +88,7 @@
        >`'id_hotel':int`
        >`'valor':int`
        >`'fecha_contratacion':Date yyyy/mm/dd`
+       >'superior': String (gobernanta o vacío si su ocupación es gobernanta)
        >`'contrasenia':String`
        >`'dias_libres':int[]` (0-6 "lunes-domingo")
      >}
